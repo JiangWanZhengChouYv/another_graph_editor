@@ -1,4 +1,6 @@
-# wrangler.toml
 name = "another-graph-editor"
-compatibility_date = "2026-12-05" 
-main = "./src/index.ts" 
+compatibility_date = "2026-12-05"
+
+[assets]
+directory = "./dist"
+not_found_handling = "single-page-application"
